@@ -17,7 +17,7 @@ It is one file, `betterppSR.exe`. It does not change `ppsr.exe` or the game's fi
 
 ## Setup
 
-You need Windows, [Cultivation](https://github.com/Grasscutters/Cultivation), ppSR, and the 4.8.51 client.
+You need Windows, [Cultivation](https://github.com/Grasscutters/Cultivation), ppSR, and the 4.8.5x client.
 
 1. Start `ppsr.exe`.
 2. Start `betterppSR.exe` and press **Start**. If it does not find ppSR, open **Folder** at the bottom of the window and enter ppSR's `misc` folder.
@@ -26,10 +26,10 @@ You need Windows, [Cultivation](https://github.com/Grasscutters/Cultivation), pp
 
 The window shows **Connected** when the game is in. Keep it open while you play.
 
-Windows may warn about an unknown publisher, because the file is not signed.
+Windows may warn about an unknown publisher, because the file is not signed. there no virus i dont need your goon data
 
 ## Keys
-
+also you can custom it too
 | Key | What it does |
 |---|---|
 | `F8` | Free camera on or off |
@@ -52,7 +52,7 @@ You can change all of them in the window, except the right mouse button and `\`.
 
 ## Known limits
 
-- It is made for client 4.8.51. Other versions **may** not work.
+- It is made for client 4.8.5x. Other versions **may** not work.
 - Many backgrounds have not been tried yet, above all the ones that belong to a map, such as Herta Space Station, Jarilo-VI and the Luofu. Choosing the background in srtool has not been tried in the game either.
 - Light cones and relics you change in the game go back to ppSR's after the next login. Change them in `freesr-data.json` to keep them.
 - Many event minigames do not work.
@@ -70,10 +70,7 @@ You can change all of them in the window, except the right mouse button and `\`.
 - Code from or based on GaCy GO by CAtlas0784, Currency-War-SR by xevviedev, and ppSR-Freecam by Agyt (original source).
 - Data and layouts from FreeSR, minatoSR, LunarCore, AstralOS, Dimbreath's TurnBasedGameData and Prydwen.gg.
 
-## License
-
-Better ppSR contains code under the GNU Affero General Public License v3.0. The full text is in the window under **Credits and license**.
-
+## Other thing
 It is free. If you paid for it, ask for your money back.
 
 Honkai: Star Rail and its data belong to their owner. This is a fan project with no connection to HoYoverse.
